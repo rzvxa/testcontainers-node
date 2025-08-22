@@ -48,6 +48,7 @@ export abstract class CredentialProvider implements RegistryAuthLocator {
             return resolve({});
           }
 
+          log.error(`STDERR IS :: ${String(stderr)}`)
           log.error(`An error occurred listing credentials: ${err}`);
           return reject(new Error("An error occurred listing credentials"));
         }
